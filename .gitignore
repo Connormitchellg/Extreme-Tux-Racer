@@ -1,0 +1,35 @@
+# Build artifacts
+*.o
+*.a
+*.lo
+*.la
+.deps/
+.libs/
+Makefile
+Makefile.in
+aclocal.m4
+autom4te.cache/
+compile
+config.guess
+config.log
+config.status
+config.sub
+configure
+depcomp
+etr_config.h
+etr_config.h.in
+install-sh
+missing
+stamp-h1
+src/etr
+src/etr.exe
+
+# Archives & AppImage / Windows local build dirs
+*.tar.xz
+*.AppImage
+*.dll
+etr.exe
+AppDir/
+build-linux/
+build-win-obj/
+config/
