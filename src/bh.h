@@ -69,6 +69,9 @@ GNU General Public License for more details.
 #	include <dirent.h>
 #	include <sys/time.h>
 #	include <GL/glx.h>
+// Xlib (pulled in by glx.h) defines these as macros, which breaks <SFML/Audio.hpp>
+#	undef Status
+#	undef None
 #	define SEP "/"
 #endif
 
